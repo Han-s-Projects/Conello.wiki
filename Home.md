@@ -1,1 +1,2 @@
-Welcome to the Conello wiki!
+# 🅲 Conello
+### 기존 서비스인 Trello 사이트의 복잡한 기능 중 핵심만 추리고 사용성을 개선하는 프로젝트에 대한 기록입니다.
